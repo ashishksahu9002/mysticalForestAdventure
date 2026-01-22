@@ -8,7 +8,6 @@ import { PreloaderViewModel } from "../view/preloader/PreloaderViewModel";
 
 export function createPrimaryViews(rootContainer) {
   createBackgroundView(rootContainer);
-  // createView(rootContainer)
   createMainGameView(rootContainer);
   createControlPanelView(rootContainer);
   createPaytableView(rootContainer);
