@@ -1,0 +1,35 @@
+{
+	"frames": {
+		"paytableBg": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 2908,
+				"h": 1816
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 2908,
+				"h": 1816
+			},
+			"sourceSize": {
+				"w": 2908,
+				"h": 1816
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "paytableBg.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 2910,
+			"h": 1818
+		},
+		"scale": "1"
+	}
+}

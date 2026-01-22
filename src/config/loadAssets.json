@@ -1,0 +1,19 @@
+{
+  "desktop": {
+    "spritesheet": [
+      "mainBg.json",
+      "splashScreen.json",
+      "controlPanel.json",
+      "mainGameAssets.json",
+      "paytableAssets1.json",
+      "paytableBg.json"
+    ],
+    "sounds": {
+      "spin": {
+        "name": "spin.mp3",
+        "volume": 1,
+        "loop": true
+      }
+    }
+  }
+}

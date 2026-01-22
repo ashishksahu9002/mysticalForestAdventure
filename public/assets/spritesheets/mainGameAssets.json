@@ -1,0 +1,315 @@
+{
+	"frames": {
+		"mainGameLogo": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 480,
+				"h": 161
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 480,
+				"h": 161
+			},
+			"sourceSize": {
+				"w": 480,
+				"h": 161
+			}
+		},
+		"reelFrame": {
+			"frame": {
+				"x": 1,
+				"y": 164,
+				"w": 1649,
+				"h": 1029
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 1649,
+				"h": 1029
+			},
+			"sourceSize": {
+				"w": 1649,
+				"h": 1029
+			}
+		},
+		"symbol0": {
+			"frame": {
+				"x": 1,
+				"y": 1195,
+				"w": 254,
+				"h": 250
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 254,
+				"h": 250
+			},
+			"sourceSize": {
+				"w": 254,
+				"h": 250
+			}
+		},
+		"symbol1": {
+			"frame": {
+				"x": 257,
+				"y": 1195,
+				"w": 238,
+				"h": 237
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 238,
+				"h": 237
+			},
+			"sourceSize": {
+				"w": 238,
+				"h": 237
+			}
+		},
+		"symbol10": {
+			"frame": {
+				"x": 497,
+				"y": 1195,
+				"w": 299,
+				"h": 284
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 299,
+				"h": 284
+			},
+			"sourceSize": {
+				"w": 299,
+				"h": 284
+			}
+		},
+		"symbol11": {
+			"frame": {
+				"x": 798,
+				"y": 1195,
+				"w": 224,
+				"h": 213
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 224,
+				"h": 213
+			},
+			"sourceSize": {
+				"w": 224,
+				"h": 213
+			}
+		},
+		"symbol2": {
+			"frame": {
+				"x": 1024,
+				"y": 1195,
+				"w": 224,
+				"h": 213
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 224,
+				"h": 213
+			},
+			"sourceSize": {
+				"w": 224,
+				"h": 213
+			}
+		},
+		"symbol3": {
+			"frame": {
+				"x": 1250,
+				"y": 1195,
+				"w": 224,
+				"h": 213
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 224,
+				"h": 213
+			},
+			"sourceSize": {
+				"w": 224,
+				"h": 213
+			}
+		},
+		"symbol4": {
+			"frame": {
+				"x": 1652,
+				"y": 1,
+				"w": 253,
+				"h": 238
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 253,
+				"h": 238
+			},
+			"sourceSize": {
+				"w": 253,
+				"h": 238
+			}
+		},
+		"symbol5": {
+			"frame": {
+				"x": 1652,
+				"y": 241,
+				"w": 245,
+				"h": 270
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 245,
+				"h": 270
+			},
+			"sourceSize": {
+				"w": 245,
+				"h": 270
+			}
+		},
+		"symbol6": {
+			"frame": {
+				"x": 1652,
+				"y": 513,
+				"w": 245,
+				"h": 270
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 245,
+				"h": 270
+			},
+			"sourceSize": {
+				"w": 245,
+				"h": 270
+			}
+		},
+		"symbol7": {
+			"frame": {
+				"x": 1652,
+				"y": 785,
+				"w": 245,
+				"h": 270
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 245,
+				"h": 270
+			},
+			"sourceSize": {
+				"w": 245,
+				"h": 270
+			}
+		},
+		"symbol8": {
+			"frame": {
+				"x": 1652,
+				"y": 1057,
+				"w": 245,
+				"h": 270
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 245,
+				"h": 270
+			},
+			"sourceSize": {
+				"w": 245,
+				"h": 270
+			}
+		},
+		"symbol9": {
+			"frame": {
+				"x": 1476,
+				"y": 1329,
+				"w": 245,
+				"h": 270
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 245,
+				"h": 270
+			},
+			"sourceSize": {
+				"w": 245,
+				"h": 270
+			}
+		},
+		"winBg": {
+			"frame": {
+				"x": 483,
+				"y": 1,
+				"w": 262,
+				"h": 106
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 262,
+				"h": 106
+			},
+			"sourceSize": {
+				"w": 262,
+				"h": 106
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "mainGameAssets.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 1906,
+			"h": 1600
+		},
+		"scale": "1"
+	}
+}
