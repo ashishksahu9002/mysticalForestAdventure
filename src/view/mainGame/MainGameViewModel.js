@@ -60,6 +60,17 @@ function stopReel(reel, updateFn, ticker) {
     const targetY = (i - 1) * SYMBOL_SIZE + SYMBOL_SIZE / 2;
     symbol.y = targetY;
   });
-  isSpinning = false;
-  UIEventBus.dispatchEvent(new Event("ENABLE_SPIN_BTN"));
+  reel.stopped = true;
+  checkAllStopped(reel);
+}
+
+function checkAllStopped(reel) {
+  const reels = reel.parent.children;
+  const allStopped = reels.every((r) => r.stopped);
+
+  if (allStopped) {
+    reels.forEach((r) => (r.stopped = false));
+    isSpinning = false;
+    UIEventBus.dispatchEvent(new Event("ENABLE_SPIN_BTN"));
+  }
 }
