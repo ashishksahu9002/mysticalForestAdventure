@@ -8,6 +8,9 @@
       "paytableAssets1.json",
       "paytableBg.json"
     ],
+    "spine": {
+      "bigWin": "bigwin.json"
+    },
     "sounds": {
       "spin": {
         "name": "spin.mp3",

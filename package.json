@@ -15,7 +15,7 @@
   "dependencies": {
     "@pixi/sound": "^5.2.0",
     "gsap": "^3.12.5",
-    "pixi-spine": "^4.0.4",
+    "pixi-spine": "^4.0.6",
     "pixi.js": "^7.3.2"
   },
   "devDependencies": {
