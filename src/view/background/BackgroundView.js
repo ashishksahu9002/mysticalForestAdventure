@@ -15,6 +15,9 @@ export function BackgroundView() {
 
   if (resource && resource.spineData) {
     const bigWinAnim = new Spine(resource.spineData);
+    bigWinAnim.x = 300;
+    bigWinAnim.y = 300;
+
     backgroundContainer.addChild(bigWinAnim);
 
     bigWinAnim.state.setAnimation(0, "01_appear_bigwin", false);
