@@ -1,5 +1,6 @@
 import { Container, Sprite, Text, Texture } from "pixi.js";
 import { UIEventBus } from "../../core/UIEventBus";
+import { getSprite } from "../../core/DisplayUtil";
 
 export function ControlPanelView() {
   const controlPanelContainer = new Container();
@@ -19,7 +20,7 @@ export function ControlPanelView() {
   tickerPanelContainer.y = -70;
   controlPanelContainer.addChild(tickerPanelContainer);
 
-  const tickerPanelFrame = new Sprite(Texture.from("woodframe"));
+  const tickerPanelFrame = getSprite("woodframe");
   tickerPanelFrame.anchor.set(0.5);
   tickerPanelFrame.name = "tickerPanelFrame";
   tickerPanelFrame.scale.set(2.1, 0.7);
@@ -38,13 +39,13 @@ export function ControlPanelView() {
   balanceContainer.name = "balanceContainer";
   controlPanelContainer.addChild(balanceContainer);
 
-  const balanceFrame = new Sprite(Texture.from("woodframe"));
+  const balanceFrame = getSprite("woodframe");
   balanceFrame.anchor.set(0.5);
   balanceFrame.name = "balanceFrame";
   balanceFrame.scale.set(0.5);
   balanceContainer.addChild(balanceFrame);
 
-  const balanceLabel = new Sprite(Texture.from("Balance_Text"));
+  const balanceLabel = getSprite("Balance_Text");
   balanceLabel.anchor.set(0.5);
   balanceLabel.scale.set(0.4);
   balanceLabel.y = -8;
@@ -66,13 +67,13 @@ export function ControlPanelView() {
   winContainer.name = "winContainer";
   controlPanelContainer.addChild(winContainer);
 
-  const winFrame = new Sprite(Texture.from("woodframe"));
+  const winFrame = getSprite("woodframe");
   winFrame.anchor.set(0.5);
   winFrame.name = "winFrame";
   winFrame.scale.set(0.5);
   winContainer.addChild(winFrame);
 
-  const winLabel = new Sprite(Texture.from("Win_Text"));
+  const winLabel = getSprite("Win_Text");
   winLabel.anchor.set(0.5);
   winLabel.scale.set(0.4);
   winLabel.y = -8;
@@ -94,13 +95,13 @@ export function ControlPanelView() {
   betContainer.x = 420;
   controlPanelContainer.addChild(betContainer);
 
-  const betFrame = new Sprite(Texture.from("woodframe"));
+  const betFrame = getSprite("woodframe");
   betFrame.anchor.set(0.5);
   betFrame.name = "betFrame";
   betFrame.scale.set(0.5);
   betContainer.addChild(betFrame);
 
-  const betLabel = new Sprite(Texture.from("Bet_Text"));
+  const betLabel = getSprite("Bet_Text");
   betLabel.anchor.set(0.5);
   betLabel.scale.set(0.4);
   betLabel.y = -8;

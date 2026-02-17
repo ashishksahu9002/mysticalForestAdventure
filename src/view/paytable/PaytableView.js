@@ -1,5 +1,6 @@
 import { Container, Graphics, Sprite, Texture } from "pixi.js";
 import { UIEventBus } from "../../core/UIEventBus";
+import { getSprite } from "../../core/DisplayUtil";
 
 export function PaytableView() {
   const paytableContainer = new Container();
@@ -14,8 +15,7 @@ export function PaytableView() {
   paytableBlanket.interactive = false;
   paytableContainer.addChild(paytableBlanket);
 
-  const paytableBg = new Sprite(Texture.from("paytableBg"));
-  paytableBg.name = "paytableBg";
+  const paytableBg = getSprite("paytableBg");
   paytableBg.scale.set(0.5);
   paytableBg.anchor.set(0.5);
   paytableBg.x = 960;
@@ -149,7 +149,7 @@ export function PaytableView() {
   page_0.name = "page_0";
   paytableContainer.addChild(page_0);
 
-  const reel = new Sprite(Texture.from("3x3_reel"));
+  const reel = getSprite("3x3_reel");
   reel.name = "reel";
   reel.anchor.set(0.5);
   reel.scale.set(0.5);
@@ -158,24 +158,21 @@ export function PaytableView() {
   reel.scale.set(0.5);
   page_0.addChild(reel);
 
-  const subheader = new Sprite(Texture.from("subheader"));
-  subheader.name = "subheader";
+  const subheader = getSprite("subheader");
   subheader.x = 1000;
   subheader.y = 185;
   subheader.anchor.set(0.5);
   subheader.scale.set(0.5);
   page_0.addChild(subheader);
 
-  const description_text = new Sprite(Texture.from("description_text"));
-  description_text.name = "description_text";
+  const description_text = getSprite("description_text");
   description_text.x = 1050;
   description_text.y = 650;
   description_text.anchor.set(0.5);
   description_text.scale.set(0.5);
   page_0.addChild(description_text);
 
-  const scatterSymbol = new Sprite(Texture.from("Scatter_symbol"));
-  scatterSymbol.name = "scatterSymbol";
+  const scatterSymbol = getSprite("Scatter_symbol");
   scatterSymbol.x = 600;
   scatterSymbol.y = 400;
   scatterSymbol.anchor.set(0.5);
@@ -186,8 +183,7 @@ export function PaytableView() {
   page_1.name = "page_1";
   paytableContainer.addChild(page_1);
 
-  const symbols = new Sprite(Texture.from("symbols"));
-  symbols.name = "symbols";
+  const symbols = getSprite("symbols");
   symbols.anchor.set(0.5);
   symbols.scale.set(0.5);
   symbols.x = 960;
@@ -205,8 +201,7 @@ export function PaytableView() {
   wild_description_text.scale.set(0.5);
   page_1.addChild(wild_description_text);
 
-  const descriptopn_text3 = new Sprite(Texture.from("descriptopn_text3"));
-  descriptopn_text3.name = "descriptopn_text3";
+  const descriptopn_text3 = getSprite("descriptopn_text3");
   descriptopn_text3.x = 1050;
   descriptopn_text3.y = 580;
   descriptopn_text3.anchor.set(0.5);
@@ -217,7 +212,7 @@ export function PaytableView() {
   page_2.name = "page_2";
   paytableContainer.addChild(page_2);
 
-  const royals = new Sprite(Texture.from("royals"));
+  const royals = getSprite("royals");
   royals.name = "royals";
   royals.anchor.set(0.5);
   royals.scale.set(0.5);
@@ -226,7 +221,7 @@ export function PaytableView() {
   royals.scale.set(0.5);
   page_2.addChild(royals);
 
-  const descriptopn_text2 = new Sprite(Texture.from("descriptopn_text3"));
+  const descriptopn_text2 = getSprite("descriptopn_text3");
   descriptopn_text2.name = "descriptopn_text2";
   descriptopn_text2.x = 960;
   descriptopn_text2.y = 580;
@@ -238,8 +233,7 @@ export function PaytableView() {
   page_3.name = "page_3";
   paytableContainer.addChild(page_3);
 
-  const paylines = new Sprite(Texture.from("desktop_payline"));
-  paylines.name = "paylines";
+  const paylines = getSprite("desktop_payline");
   paylines.anchor.set(0.5);
   paylines.scale.set(0.5);
   paylines.x = 960;

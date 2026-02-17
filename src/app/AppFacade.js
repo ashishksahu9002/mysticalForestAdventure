@@ -13,6 +13,8 @@ export function createAppFacade() {
   document.body.appendChild(app.view);
   globalThis.__PIXI_APP__ = app;
 
+  // console.log("FPS : ",app.ticker.FPS);
+
   const rootContainer = new Container();
   rootContainer.name = "rootContainer";
   app.stage.addChild(rootContainer);

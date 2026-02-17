@@ -1,21 +1,20 @@
 import gsap from "gsap";
 import { Container, Graphics, Sprite, Text, Texture, Ticker } from "pixi.js";
+import { getSprite } from "../../core/DisplayUtil";
 
 export function PreloaderView() {
   const preloaderContainer = new Container();
   preloaderContainer.name = "preloaderContainer";
 
-  const preloaderBackground = new Sprite(Texture.from("preloaderBackground"));
+  const preloaderBackground = getSprite("preloaderBackground");
   console.log(window.innerHeight, window.innerWidth);
-  preloaderBackground.name = "preloaderBackground";
   preloaderContainer.addChild(preloaderBackground);
 
-  const preloaderGameLogo = new Sprite(Texture.from("preloaderGameLogo"));
+  const preloaderGameLogo = getSprite("preloaderGameLogo");
   preloaderGameLogo.x = 960;
   preloaderGameLogo.y = 250;
   preloaderGameLogo.anchor.set(0.5);
   preloaderGameLogo.scale.set(0.6);
-  preloaderGameLogo.name = "preloaderGameLogo";
   preloaderContainer.addChild(preloaderGameLogo);
 
   const loadingContainer = new Container();
@@ -28,14 +27,11 @@ export function PreloaderView() {
   fillContainer.name = "fillContainer";
   loadingContainer.addChild(fillContainer);
 
-  const loadingBarEmpty = new Sprite(Texture.from("loadingBarEmpty"));
-  loadingBarEmpty.name = "loadingBarEmpty";
+  const loadingBarEmpty = getSprite("loadingBarEmpty");
   fillContainer.addChild(loadingBarEmpty);
-  const loadingBarFill = new Sprite(Texture.from("loadingBarFill"));
-  loadingBarFill.name = "loadingBarFill";
+  const loadingBarFill = getSprite("loadingBarFill");
   fillContainer.addChild(loadingBarFill);
-  const loadingBarDesign = new Sprite(Texture.from("loadingBarDesign"));
-  loadingBarDesign.name = "loadingBarDesign";
+  const loadingBarDesign = getSprite("loadingBarDesign");
   fillContainer.addChild(loadingBarDesign);
 
   const fillMask = new Graphics();
@@ -48,8 +44,7 @@ export function PreloaderView() {
   fillContainer.addChild(fillMask);
   loadingBarFill.mask = fillMask;
 
-  const loadingText = new Sprite(Texture.from("loadingText"));
-  loadingText.name = "loadingText";
+  const loadingText = getSprite("loadingText");
   loadingText.x = 440;
   loadingText.y = 100;
   loadingContainer.addChild(loadingText);

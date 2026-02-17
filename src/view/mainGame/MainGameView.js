@@ -1,4 +1,5 @@
 import { Container, Graphics, Sprite, Texture } from "pixi.js";
+import { getSprite } from "../../core/DisplayUtil";
 
 const REEL_WIDTH = 100;
 const REEL_HEIGHT = 300;
@@ -17,11 +18,11 @@ export function MainGameView() {
   reelContainer.y = 110;
   mainGameContainer.addChild(reelContainer);
 
-  const reelFrame = new Sprite(Texture.from("reelFrame"));
+  const reelFrame = getSprite("reelFrame");
   reelFrame.scale.set(0.65, 0.7);
   reelContainer.addChild(reelFrame);
 
-  const gameLogo = new Sprite(Texture.from("mainGameLogo"));
+  const gameLogo = getSprite("mainGameLogo");
   gameLogo.scale.set(0.7);
   gameLogo.x = 355;
   reelContainer.addChild(gameLogo);

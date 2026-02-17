@@ -1,13 +1,13 @@
 import "pixi-spine";
 import { Assets, Container, Sprite, Texture } from "pixi.js";
 import { Spine } from "pixi-spine";
+import { getSprite } from "../../core/DisplayUtil";
 
 export function BackgroundView() {
   const backgroundContainer = new Container();
   backgroundContainer.name = "backgroundContainer";
 
-  const mainBg = new Sprite(Texture.from("mainBg"));
-  mainBg.name = "mainBg";
+  const mainBg = getSprite("mainBg");
   mainBg.scale.set(0.5);
   backgroundContainer.addChild(mainBg);
 
@@ -18,7 +18,7 @@ export function BackgroundView() {
     bigWinAnim.x = 300;
     bigWinAnim.y = 300;
 
-    backgroundContainer.addChild(bigWinAnim);
+    // backgroundContainer.addChild(bigWinAnim);
 
     bigWinAnim.state.setAnimation(0, "01_appear_bigwin", false);
     bigWinAnim.state.addAnimation(0, "01_idle_bigwin", true, 0);

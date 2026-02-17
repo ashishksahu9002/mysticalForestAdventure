@@ -17,7 +17,6 @@ export function loadAssets(onProgress) {
   const spines = Object.entries(spineData).map(([key, file]) => ({
     alias: key,
     src: SPINE_BASE + file,
-    data: { type: "spine" },
   }));
 
   Assets.add(spines);
